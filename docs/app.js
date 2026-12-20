@@ -1,10 +1,10 @@
 // TEPO challenge site — configurazione video.
-// Interim: anteprima Drive del video. Finale: asset della release v1.0.
+// Player: asset della release v0.3. Al video finale: asset della release v1.0.
 const VIDEO = {
   driveFileId: "1oz8A6StIrlBEX5CDCyl7XPJavnQfMZ4a",
   driveFolder: "https://drive.google.com/drive/folders/1LLCPxLvsFUsouXpOc7EeiEuAmsWjdC9W?usp=sharing",
-  releaseUrl: "https://github.com/T-E-P-O/challenge-video/releases/download/v1.0/TEPO-video-challenge_v1.0.mp4",
-  useRelease: false
+  releaseUrl: "https://github.com/T-E-P-O/challenge-video/releases/download/v0.3/TEPO-video-challenge_v0.3.mp4",
+  useRelease: true
 };
 
 const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;

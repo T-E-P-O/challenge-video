@@ -1,0 +1,5 @@
+# I file video si pubblicano solo come asset di release, mai nel tree.
+*.mp4
+*.mov
+*.webm
+*.mkv

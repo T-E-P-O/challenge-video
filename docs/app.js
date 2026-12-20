@@ -1,9 +1,9 @@
 // TEPO challenge site — configurazione video.
-// Player: asset della release v0.3. Al video finale: asset della release v1.0.
+// Player: asset Full HD della release v0.4 (la 4K è scaricabile dalla release). Al video finale: asset della release v1.0.
 const VIDEO = {
-  driveFileId: "1oz8A6StIrlBEX5CDCyl7XPJavnQfMZ4a",
+  driveFileId: "1qyQCSvqAuew4Vu-T9P6F83fOP-sFE9SG",
   driveFolder: "https://drive.google.com/drive/folders/1LLCPxLvsFUsouXpOc7EeiEuAmsWjdC9W?usp=sharing",
-  releaseUrl: "https://github.com/T-E-P-O/challenge-video/releases/download/v0.3/TEPO-video-challenge_v0.3.mp4",
+  releaseUrl: "https://github.com/T-E-P-O/challenge-video/releases/download/v0.4/TEPO-video-challenge_v0.4.mp4",
   useRelease: true
 };
 

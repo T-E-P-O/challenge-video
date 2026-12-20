@@ -16,7 +16,7 @@ TEPO aiuta il tecnico comunale a scegliere come spendere il budget di efficienta
 - Produzione: HyperFrames, con registrazioni reali dell'interfaccia.
 - Dati: il dataset dimostrativo è sintetico e dichiarato; il pilot sui consumi reali delle 8 scuole forniti dal Comune di Trento è citato senza cifre di dettaglio.
 - Stato: video finale in produzione a partire dall'anteprima scelta dal team; sarà disponibile come asset della release `v1.0`, insieme ai sottotitoli, dopo consegna e pitch.
-- Versioni di anteprima: prerelease [Video challenge - anteprima v0.1](https://github.com/T-E-P-O/challenge-video/releases/tag/v0.1), la base scelta per il video finale, e [Video challenge - anteprima v0.2](https://github.com/T-E-P-O/challenge-video/releases/tag/v0.2), la variante con montaggio più rapido e ritmato.
+- Versioni di anteprima: prerelease [Video challenge - anteprima v0.1](https://github.com/T-E-P-O/challenge-video/releases/tag/v0.1), la base scelta per il video finale, [Video challenge - anteprima v0.2](https://github.com/T-E-P-O/challenge-video/releases/tag/v0.2), la variante con montaggio più rapido e ritmato, [Video challenge - anteprima v0.3](https://github.com/T-E-P-O/challenge-video/releases/tag/v0.3) in Full HD e 4K, e [Video challenge - anteprima v0.4](https://github.com/T-E-P-O/challenge-video/releases/tag/v0.4), la più recente (1:56), riprodotta dal player del sito in Full HD (versione 4K in aggiunta alla release).
 
 ## Il sito
 

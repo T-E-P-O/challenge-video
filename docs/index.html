@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TEPO — Tante strade possibili. Un solo budget.</title>
+<meta name="description" content="TEPO aiuta il Comune a scegliere gli interventi di efficientamento energetico con il massimo beneficio: portafoglio ottimo calcolato da un solver esatto, con le ragioni di ogni scelta.">
+<link rel="icon" type="image/png" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="scroll-progress" aria-hidden="true"></div>
+
+<header class="nav">
+  <a class="brand" href="#top" aria-label="TEPO, torna su">
+    <img src="assets/logo.png" alt="" width="34" height="34">
+    <span>TEPO</span>
+  </a>
+  <nav aria-label="Sezioni della pagina">
+    <a href="#video">Video</a>
+    <a href="#come-funziona">Come funziona</a>
+    <a href="#dati">Dati</a>
+    <a href="#business-plan">Business plan</a>
+    <a href="#team">Team</a>
+    <a href="#faq">FAQ</a>
+  </nav>
+  <a class="btn btn-small" href="https://tepobozza.onrender.com" target="_blank" rel="noopener">Prova la demo</a>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-text reveal">
+      <p class="kicker">100 progetti per il Comune di Trento · Ingegneria del Software, UniTrento</p>
+      <h1>Tante strade possibili.<br><span class="accent">Un solo budget.</span></h1>
+      <p class="lead">TEPO aiuta il tecnico comunale a spendere meglio il budget di efficientamento energetico: dato un catalogo di interventi e un budget limitato, calcola il <strong>portafoglio ottimo</strong> e spiega ogni scelta, in modo deterministico e verificabile.</p>
+      <div class="hero-cta">
+        <a class="btn" href="#video">Guarda il video</a>
+        <a class="btn btn-ghost" href="https://tepobozza.onrender.com" target="_blank" rel="noopener">Apri la demo dal vivo</a>
+      </div>
+      <p class="hero-note">Demo pubblica su dati sintetici dichiarati, senza account. Il pilot sui consumi reali delle 8 scuole di Trento è già in corso.</p>
+    </div>
+    <div class="hero-media reveal">
+      <a class="poster-card" href="#video" aria-label="Vai al video di presentazione">
+        <img src="assets/poster.jpg" alt="Frame del video TEPO: il problema delle scelte con un solo budget" width="1920" height="1080">
+        <span class="play" aria-hidden="true"></span>
+      </a>
+      <div class="budget-bar" aria-hidden="true">
+        <span class="budget-label">Budget comunale</span>
+        <span class="budget-track"><span class="budget-fill"></span></span>
+        <span class="budget-note">non basta per tutto</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="stats reveal" aria-label="Numeri del dataset dimostrativo">
+    <div class="stat"><span class="stat-num" data-count="100">0</span><span class="stat-label">edifici nella demo</span></div>
+    <div class="stat"><span class="stat-num" data-count="300">0</span><span class="stat-label">interventi candidati</span></div>
+    <div class="stat"><span class="stat-num" data-count="9">0</span><span class="stat-label">motivi espliciti per ogni esclusione</span></div>
+    <div class="stat"><span class="stat-num" data-count="208">0</span><span class="stat-label">test automatici (138 backend, 70 frontend)</span></div>
+  </section>
+
+  <!-- VIDEO -->
+  <section id="video" class="section">
+    <p class="kicker reveal">Il video della challenge</p>
+    <h2 class="reveal">Novanta secondi per capirlo. <span class="accent">Poi i numeri.</span></h2>
+    <p class="section-lead reveal">Il video presenta il problema e la soluzione in forma di launch: si capisce subito, senza dati tecnici. La dimostrazione tecnica completa è nella demo dal vivo e nel video d’esame. Qui sotto trovi l'anteprima del video scelta dal team; il video finale, con la voce registrata dal team, sarà pubblicato nella release <code>v1.0</code> di questa repository dopo consegna e pitch.</p>
+    <div class="player reveal" id="player">
+      <img class="player-poster" src="assets/poster.jpg" alt="Anteprima del video TEPO" width="1920" height="1080">
+      <button class="player-btn" id="playBtn" type="button" aria-label="Riproduci l'anteprima del video">
+        <span class="play" aria-hidden="true"></span>
+        <span>Guarda l'anteprima (1:50)</span>
+      </button>
+    </div>
+    <div class="draft-links reveal">
+      <span>Versioni di anteprima in questa repository:</span>
+      <a href="https://github.com/T-E-P-O/challenge-video/releases/tag/v0.1">Anteprima v0.1</a>
+      <a href="https://github.com/T-E-P-O/challenge-video/releases/tag/v0.2">Anteprima v0.2</a>
+      <a href="https://github.com/T-E-P-O/challenge-video/releases/tag/v0.3">Anteprima v0.3</a>
+      <span class="draft-note">Versioni di anteprima: il video finale sarà pubblicato come release v1.0.</span>
+    </div>
+  </section>
+
+  <!-- PROBLEMA -->
+  <section class="section">
+    <p class="kicker reveal">Il problema</p>
+    <h2 class="reveal">Decidere bene, con un budget che <span class="accent">non basta per tutto</span></h2>
+    <div class="cards-3">
+      <article class="card reveal">
+        <h3>Centinaia di interventi, combinazioni infinite</h3>
+        <p>Con 300 interventi candidati le combinazioni possibili sono 2<sup>300</sup>: nessuna selezione manuale può garantire la migliore, né spiegare in modo coerente perché un intervento resta fuori.</p>
+      </article>
+      <article class="card reveal">
+        <h3>Decisioni da giustificare</h3>
+        <p>Ogni euro pubblico va motivato in un atto amministrativo. Serve una decisione riproducibile: stessi dati e stesso budget, stesso risultato, con le ragioni scritte.</p>
+      </article>
+      <article class="card reveal">
+        <h3>Vincoli reali, non solo costi</h3>
+        <p>Prerequisiti, incompatibilità, interventi obbligatori o già finanziati, obiettivi su energia, euro o CO<sub>2</sub>: il portafoglio deve rispettare i vincoli dichiarati e mostrarne gli effetti.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- COME FUNZIONA -->
+  <section id="come-funziona" class="section">
+    <p class="kicker reveal">Come funziona</p>
+    <h2 class="reveal">Chiedi in parole. <span class="accent">TEPO calcola.</span></h2>
+    <ol class="steps">
+      <li class="step reveal">
+        <span class="step-num">1</span>
+        <h3>Descrivi lo scenario</h3>
+        <p>Budget, obiettivo (energia, euro o CO<sub>2</sub>) e vincoli, anche in linguaggio naturale: l’assistente AI traduce la richiesta in una proposta di parametri.</p>
+      </li>
+      <li class="step reveal">
+        <span class="step-num">2</span>
+        <h3>Confermi la proposta</h3>
+        <p>L’assistente propone, non decide: la proposta non è applicata finché l’operatore non la accetta o la modifica. Il controllo umano è per costruzione.</p>
+      </li>
+      <li class="step reveal">
+        <span class="step-num">3</span>
+        <h3>Il solver decide, con le ragioni</h3>
+        <p>Un solver esatto CP-SAT calcola il portafoglio ottimo. Ogni inclusione ed esclusione ha un motivo esplicito, tra 9 codici deterministici.</p>
+      </li>
+    </ol>
+
+    <div class="demo-toy reveal">
+      <div class="toy-head">
+        <h3>Prova il meccanismo, in miniatura</h3>
+        <p>Muovi il budget: gli edifici si accendono e il portafoglio cambia. È una mini-demo illustrativa con dati giocattolo; il sistema reale ottimizza su 300 interventi con vincoli completi.</p>
+      </div>
+      <div class="toy-body">
+        <div class="toy-controls">
+          <label for="budgetRange">Budget disponibile: <output id="budgetOut">€1,6 Mln</output></label>
+          <input type="range" id="budgetRange" min="5" max="30" step="1" value="16" aria-describedby="toyResults">
+          <div class="toy-buildings" id="toyBuildings" aria-hidden="true"></div>
+          <p class="toy-legend"><span class="dot dot-on"></span> intervento finanziato <span class="dot"></span> fuori dal portafoglio</p>
+        </div>
+        <div class="toy-results" id="toyResults" aria-live="polite">
+          <div class="toy-kpis">
+            <div><span class="kpi-num" id="kpiInvest">–</span><span class="kpi-label">investimento usato</span></div>
+            <div><span class="kpi-num" id="kpiSave">–</span><span class="kpi-label">risparmio annuo stimato</span></div>
+            <div><span class="kpi-num" id="kpiCo2">–</span><span class="kpi-label">CO<sub>2</sub> evitata / anno</span></div>
+          </div>
+          <ul class="toy-list" id="toyList"></ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="ai-card reveal">
+      <div class="ai-chat">
+        <p class="ai-kicker">Assistente AI · in linguaggio naturale</p>
+        <p class="ai-msg">“Voglio dare priorità al fotovoltaico nelle scuole e intervenire prima sugli edifici più energivori.”</p>
+        <div class="ai-proposal">
+          <span>Candidati: solo edifici scolastici</span>
+          <span>Obiettivo: riduzione CO<sub>2</sub></span>
+          <span class="ai-actions"><span class="chip chip-dark">Accetta la proposta</span><span class="chip">Modifica</span></span>
+        </div>
+      </div>
+      <div class="ai-side">
+        <p class="ai-side-title">L’assistente propone. Non decide.</p>
+        <p>Traduce una richiesta in linguaggio naturale in una proposta di parametri, che resta inattiva finché l’operatore non la accetta.</p>
+        <p class="solver-note"><strong>Il solver resta l’autorità.</strong> Il risultato lo calcola sempre il modello matematico, non l’assistente.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FIDUCIA -->
+  <section class="section">
+    <p class="kicker reveal">Perché fidarsi</p>
+    <h2 class="reveal">Ottimo provato, <span class="accent">non stimato</span></h2>
+    <div class="cards-2">
+      <article class="card reveal">
+        <h3>Solver esatto e deterministico</h3>
+        <p>OR-Tools CP-SAT con spareggio deterministico in 4 passi e interi in centesimi per il denaro: a parità di dati e budget, chiunque riesegue ottiene lo stesso portafoglio. La parità con il calcolo esaustivo è verificata nei test, e il risultato dichiara se l’ottimalità è provata.</p>
+      </article>
+      <article class="card reveal">
+        <h3>Ragioni esplicite, mai inventate</h3>
+        <p>Ogni esclusione ha uno dei 9 reason code deterministici: budget esaurito, prerequisito mancante, incompatibilità, e anche “non ottimale” quando la causa non è certificabile. TEPO non inventa motivi.</p>
+      </article>
+      <article class="card reveal">
+        <h3>Confronti e sensibilità</h3>
+        <p>Confronto A/B tra scenari con delta su investimento, energia, euro e CO<sub>2</sub>, e analisi di sensibilità: quali interventi restano stabili al variare del budget e quali oscillano.</p>
+      </article>
+      <article class="card reveal">
+        <h3>Verificabile end-to-end</h3>
+        <p>20 endpoint REST documentati, audit di ogni run con hash del problema, 138 test backend e 70 frontend in integrazione continua a ogni pull request.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- DATI -->
+  <section id="dati" class="section">
+    <p class="kicker reveal">I dati</p>
+    <h2 class="reveal">Sintetici e dichiarati in demo, <span class="accent">reali nel pilot</span></h2>
+    <div class="cards-2">
+      <article class="card reveal">
+        <h3>La demo pubblica</h3>
+        <p>100 edifici e 300 interventi candidati in 6 tipologie, per €16,41 Mln di capitale richiesto e €1,85 Mln/anno di risparmio potenziale nel modello dichiarato. Tutto è marcato sintetico: la demo serve a valutare il sistema senza account e senza dati sensibili.</p>
+      </article>
+      <article class="card reveal">
+        <h3>Il pilot con il Comune</h3>
+        <p>Il 27 ottobre 2026 il Comune di Trento ha fornito i consumi mensili reali di 8 scuole: elettricità 2017–2025 e gas 2023–2025. Baseline 2025 misurato: <strong>2,63 GWh</strong> e <strong>526 t di CO<sub>2</sub></strong>. Per completare il pilot servono superfici riscaldate, indirizzi e il catalogo degli interventi: l’import è da CSV con validazione, anteprima degli scarti e provenienza tracciata per record.</p>
+      </article>
+    </div>
+    <p class="honesty reveal">Il limite principale è dichiarato: TEPO ottimizza rispetto alle stime nel catalogo. La qualità delle stime (audit energetici, APE) resta decisiva, e l’analisi di sensibilità rende trasparente l’effetto di ogni ipotesi.</p>
+  </section>
+
+  <!-- SICUREZZA -->
+  <section class="section">
+    <p class="kicker reveal">Sicurezza e identità</p>
+    <h2 class="reveal">Backoffice per operatori, <span class="accent">non un portale cittadino</span></h2>
+    <div class="cards-3">
+      <article class="card reveal">
+        <h3>Demo protetta</h3>
+        <p>Le letture e l’ottimizzazione sono pubbliche sui dati sintetici, così la valutazione non richiede account. Le scritture sul catalogo sono protette da token amministratore e disabilitate in sua assenza.</p>
+      </article>
+      <article class="card reveal">
+        <h3>Produzione: identità del Comune</h3>
+        <p>In adozione reale accederebbero solo gli operatori comunali autorizzati, tramite l’Identity Provider del Comune o, in sua assenza, SPID per uso professionale o CIE di livello 2. Ruoli e autorizzazioni li governa il Comune, Service Provider e titolare dei dati; il fornitore implementa l’integrazione come referente tecnico.</p>
+      </article>
+      <article class="card reveal">
+        <h3>Niente dati dei cittadini</h3>
+        <p>TEPO tratta edifici e interventi, non dati personali dei cittadini. SPID e CIE nella loro funzione di identificazione del cittadino non rientrano nel perimetro: non è previsto un accesso rivolto ai cittadini.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- BUSINESS PLAN -->
+  <section id="business-plan" class="section">
+    <p class="kicker reveal">Business plan</p>
+    <h2 class="reveal">Un servizio per i Comuni, <span class="accent">ancorato al risparmio</span></h2>
+    <p class="section-lead reveal">TEPO è proposto come servizio ricorrente B2G: per un Comune con risparmi potenziali dell’ordine del milione di euro annuo, il canone rappresenta meno dell’1% del beneficio che il sistema aiuta a ottenere. Il setup include il supporto tecnico all’integrazione con l’Identity Provider comunale e la configurazione dei ruoli operatore.</p>
+    <div class="pricing">
+      <article class="price-card reveal"><span class="price">€12.000<span>/anno</span></span><h3>Licenza SaaS</h3><p>Per Comune, ricorrente: supporto decisionale completo.</p></article>
+      <article class="price-card reveal"><span class="price">€4.000</span><h3>Setup e onboarding</h3><p>Una tantum: catalogo iniziale, integrazione identità, ruoli.</p></article>
+      <article class="price-card reveal"><span class="price">€3.000<span>/anno</span></span><h3>Catalogo e dati</h3><p>Aggiornamento del catalogo e supporto dati, ricorrente.</p></article>
+      <article class="price-card reveal"><span class="price">€1.500</span><h3>Formazione</h3><p>Una tantum: formazione degli operatori comunali.</p></article>
+    </div>
+    <div class="plan-bars reveal" aria-label="Prospetto 2027-2031: Comuni clienti e ricavi">
+      <div class="plan-row"><span>2027 · pilot Trento</span><span class="bar" style="--w:4%"></span><span>1 Comune · €20.500</span></div>
+      <div class="plan-row"><span>2029 · pareggio</span><span class="bar" style="--w:24%"></span><span>10 Comuni · €238.200</span></div>
+      <div class="plan-row"><span>2031</span><span class="bar" style="--w:100%"></span><span>35 Comuni · €1.019.250</span></div>
+      <p class="plan-note">Prospetto quinquennale sul modello del corso: punto di pareggio nel 2029 con 10 Comuni clienti, fabbisogno iniziale di circa €150.000. Il rischio principale non è il prezzo ma il ciclo di vendita alla PA: per questo il pilot con Trento vale come referenza.</p>
+    </div>
+  </section>
+
+  <!-- TEAM -->
+  <section id="team" class="section">
+    <p class="kicker reveal">Team T14</p>
+    <h2 class="reveal">Tre studenti, <span class="accent">un sistema intero da difendere</span></h2>
+    <div class="cards-3">
+      <article class="card person reveal">
+        <h3>Mirco Negri</h3>
+        <p class="role">Project leader e sviluppatore full-stack</p>
+        <p>Coordinamento, integrazione del prodotto e sviluppo end-to-end.</p>
+        <a href="https://github.com/mirconegri" target="_blank" rel="noopener">github.com/mirconegri</a>
+      </article>
+      <article class="card person reveal">
+        <h3>Gabriele Duca</h3>
+        <p class="role">Analista e progettista</p>
+        <p>Design thinking, requisiti, scenari decisionali, backend e sicurezza.</p>
+        <a href="https://github.com/ghebbb" target="_blank" rel="noopener">github.com/ghebbb</a>
+      </article>
+      <article class="card person reveal">
+        <h3>Riccardo Scheda</h3>
+        <p class="role">Progettista e responsabile documentazione</p>
+        <p>Architettura, diagrammi, tracciabilità requisiti–test e deliverable.</p>
+        <a href="https://github.com/scheddiee" target="_blank" rel="noopener">github.com/scheddiee</a>
+      </article>
+    </div>
+    <p class="honesty reveal">Ruoli principali con responsabilità condivisa: requisiti, codice e documenti sono revisionati incrociatamente, così all’esame ciascun componente sa difendere l’intero progetto.</p>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="section">
+    <p class="kicker reveal">Domande frequenti</p>
+    <h2 class="reveal">Le domande della giuria, <span class="accent">con risposte concrete</span></h2>
+    <div class="faq">
+      <details class="reveal"><summary>Perché non usare un foglio Excel?</summary><p>Con 300 interventi binari le combinazioni sono 2<sup>300</sup>: nessuna euristica manuale garantisce l’ottimo né spiega le esclusioni in modo coerente. Excel resta ottimo per il catalogo; TEPO aggiunge la decisione ottima, riproducibile e motivata.</p></details>
+      <details class="reveal"><summary>L’AI decide al posto dei tecnici?</summary><p>No. L’AI aiuta a formulare lo scenario in linguaggio naturale e propone i parametri; il tecnico conferma; il calcolo è deterministico e le ragioni sono esplicite. Il controllo umano è per costruzione, non una promessa.</p></details>
+      <details class="reveal"><summary>I risparmi stimati sono realistici?</summary><p>Nel dataset demo derivano da un modello dichiarato e sono marcati sintetici. Con il catalogo reale dipendono dalla qualità delle stime degli interventi: TEPO ottimizza rispetto alle stime fornite e rende trasparente l’effetto di ogni ipotesi tramite l’analisi di sensibilità. Il pilot sulle 8 scuole parte da un baseline misurato: 2,63 GWh e 526 t di CO<sub>2</sub> nel 2025.</p></details>
+      <details class="reveal"><summary>Servono SPID o CIE per usare TEPO?</summary><p>TEPO è backoffice per i tecnici del Comune, non un servizio per i cittadini. In produzione accederebbero solo gli operatori autorizzati, tramite l’Identity Provider del Comune oppure SPID professionale o CIE di livello 2, con ruoli governati dal Comune. Nella demo pubblica le letture sono libere su dati sintetici e le scritture sono protette da token.</p></details>
+      <details class="reveal"><summary>Quanto costa mantenerlo?</summary><p>Un’istanza containerizzata con PostgreSQL: costi infrastrutturali minimi su cloud o server comunale. Il costo vero è tenere aggiornato il catalogo degli interventi, che è già un’attività del servizio tecnico: TEPO la rende riutilizzabile a ogni ciclo di bilancio. Il modello commerciale è nel business plan qui sopra.</p></details>
+      <details class="reveal"><summary>Funziona anche per altri Comuni?</summary><p>Sì: il modello è indipendente dal territorio (edifici, interventi, vincoli, budget). Cambiano catalogo e tariffe, non il motore. È la base del modello B2G: lo stesso supporto decisionale per le amministrazioni con fondi di transizione energetica.</p></details>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta reveal">
+    <h2>Tu decidi. <span class="accent">TEPO calcola.</span></h2>
+    <p>Prova la demo, leggi il report finale o esplora il codice: ogni numero di questa pagina è verificabile nelle repository del progetto.</p>
+    <div class="hero-cta">
+      <a class="btn" href="https://tepobozza.onrender.com" target="_blank" rel="noopener">Prova la demo</a>
+      <a class="btn btn-ghost" href="https://github.com/T-E-P-O/D3/releases/tag/v1.1" target="_blank" rel="noopener">Leggi il D3</a>
+      <a class="btn btn-ghost" href="https://github.com/T-E-P-O/TEPO" target="_blank" rel="noopener">Codice sorgente</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>TEPO — Trento Energy Portfolio Optimizer · Gruppo T14: Mirco Negri, Gabriele Duca, Riccardo Scheda</p>
+  <p>Corso di Ingegneria del Software, Università di Trento · Challenge “100 progetti per il Comune di Trento”</p>
+  <p class="foot-note">La demo pubblica usa un dataset sintetico dichiarato. Il video finale sarà pubblicato in questa repository come release <code>v1.0</code> dopo consegna e pitch; le versioni di anteprima sono nelle prerelease.</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

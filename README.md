@@ -26,7 +26,7 @@ La pagina di presentazione del progetto è online su GitHub Pages: https://t-e-p
 
 - Demo pubblica: https://tepo.onrender.com
 - Codice sorgente: https://github.com/T-E-P-O/TEPO
-- Report finale (D3): https://github.com/T-E-P-O/D3/releases/tag/v1.1
+- Report finale (D3): https://github.com/T-E-P-O/D3/releases/tag/v1.2
 
 ## Team T14
 

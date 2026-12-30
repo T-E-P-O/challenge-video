@@ -42,7 +42,7 @@
         <a class="btn" href="#video">Guarda il video</a>
         <a class="btn btn-ghost" href="https://tepo.onrender.com" target="_blank" rel="noopener">Apri la demo dal vivo</a>
       </div>
-      <p class="hero-note">Demo pubblica su dati sintetici dichiarati, senza account. Il pilot sui consumi reali delle 8 scuole di Trento è già in corso.</p>
+      <p class="hero-note">Demo pubblica su dati sintetici dichiarati, senza account. Un eventuale pilot su dati reali richiede l’autorizzazione del Comune.</p>
     </div>
     <div class="hero-media reveal">
       <a class="poster-card" href="#video" aria-label="Vai al video di presentazione">
@@ -198,15 +198,15 @@
   <!-- DATI -->
   <section id="dati" class="section">
     <p class="kicker reveal">I dati</p>
-    <h2 class="reveal">Sintetici e dichiarati in demo, <span class="accent">reali nel pilot</span></h2>
+    <h2 class="reveal">Sintetici e dichiarati in demo, <span class="accent">pilot da autorizzare</span></h2>
     <div class="cards-2">
       <article class="card reveal">
         <h3>La demo pubblica</h3>
         <p>100 edifici e 300 interventi candidati in 6 tipologie, per €16,41 Mln di capitale richiesto e €1,85 Mln/anno di risparmio potenziale nel modello dichiarato. Tutto è marcato sintetico: la demo serve a valutare il sistema senza account e senza dati sensibili.</p>
       </article>
       <article class="card reveal">
-        <h3>Il pilot con il Comune</h3>
-        <p>Il 27 ottobre 2026 il Comune di Trento ha fornito i consumi mensili reali di 8 scuole: elettricità 2017–2025 e gas 2023–2025. Baseline 2025 misurato: <strong>2,63 GWh</strong> e <strong>526 t di CO<sub>2</sub></strong>. Per completare il pilot servono superfici riscaldate, indirizzi e il catalogo degli interventi: l’import è da CSV con validazione, anteprima degli scarti e provenienza tracciata per record.</p>
+        <h3>Il pilot da autorizzare</h3>
+        <p>Un eventuale pilot su dati reali del Comune richiede prima un’autorizzazione esplicita all’uso dei dati e alla pubblicazione di eventuali aggregati. Finché l’autorizzazione non è registrata, la demo pubblica resta su dati sintetici dichiarati e nessun dato reale o aggregato reale viene pubblicato.</p>
       </article>
     </div>
     <p class="honesty reveal">Il limite principale è dichiarato: TEPO ottimizza rispetto alle stime nel catalogo. La qualità delle stime (audit energetici, APE) resta decisiva, e l’analisi di sensibilità rende trasparente l’effetto di ogni ipotesi.</p>
@@ -285,7 +285,7 @@
     <div class="faq">
       <details class="reveal"><summary>Perché non usare un foglio Excel?</summary><p>Con 300 interventi binari le combinazioni sono 2<sup>300</sup>: nessuna euristica manuale garantisce l’ottimo né spiega le esclusioni in modo coerente. Excel resta ottimo per il catalogo; TEPO aggiunge la decisione ottima, riproducibile e motivata.</p></details>
       <details class="reveal"><summary>L’AI decide al posto dei tecnici?</summary><p>No. L’AI aiuta a formulare lo scenario in linguaggio naturale e propone i parametri; il tecnico conferma; il calcolo è deterministico e le ragioni sono esplicite. Il controllo umano è per costruzione, non una promessa.</p></details>
-      <details class="reveal"><summary>I risparmi stimati sono realistici?</summary><p>Nel dataset demo derivano da un modello dichiarato e sono marcati sintetici. Con il catalogo reale dipendono dalla qualità delle stime degli interventi: TEPO ottimizza rispetto alle stime fornite e rende trasparente l’effetto di ogni ipotesi tramite l’analisi di sensibilità. Il pilot sulle 8 scuole parte da un baseline misurato: 2,63 GWh e 526 t di CO<sub>2</sub> nel 2025.</p></details>
+      <details class="reveal"><summary>I risparmi stimati sono realistici?</summary><p>Nel dataset demo derivano da un modello dichiarato e sono marcati sintetici. Con il catalogo reale dipendono dalla qualità delle stime degli interventi: TEPO ottimizza rispetto alle stime fornite e rende trasparente l’effetto di ogni ipotesi tramite l’analisi di sensibilità. Un eventuale pilot su dati reali richiede l’autorizzazione del Comune prima di qualsiasi pubblicazione di aggregati.</p></details>
       <details class="reveal"><summary>Servono SPID o CIE per usare TEPO?</summary><p>TEPO è backoffice per i tecnici del Comune, non un servizio per i cittadini. In produzione accederebbero solo gli operatori autorizzati, tramite l’Identity Provider del Comune oppure SPID professionale o CIE di livello 2, con ruoli governati dal Comune. Nella demo pubblica le letture sono libere su dati sintetici e le scritture sono protette da token.</p></details>
       <details class="reveal"><summary>Quanto costa mantenerlo?</summary><p>Un’istanza containerizzata con PostgreSQL: costi infrastrutturali minimi su cloud o server comunale. Il costo vero è tenere aggiornato il catalogo degli interventi, che è già un’attività del servizio tecnico: TEPO la rende riutilizzabile a ogni ciclo di bilancio. Il modello commerciale è nel business plan qui sopra.</p></details>
       <details class="reveal"><summary>Funziona anche per altri Comuni?</summary><p>Sì: il modello è indipendente dal territorio (edifici, interventi, vincoli, budget). Cambiano catalogo e tariffe, non il motore. È la base del modello B2G: lo stesso supporto decisionale per le amministrazioni con fondi di transizione energetica.</p></details>

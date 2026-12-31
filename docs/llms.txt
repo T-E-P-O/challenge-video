@@ -1,0 +1,55 @@
+# TEPO — Trento Energy Portfolio Optimizer
+
+> Decision Support System per la selezione di portafogli di interventi di
+> efficientamento energetico sul patrimonio edilizio del Comune di Trento.
+> L'AI propone. L'utente confronta. Il Comune decide.
+> Progetto accademico del team T14 (Mirco Negri, Gabriele Duca, Riccardo
+> Scheda) per il corso di Ingegneria del Software dell'Università degli
+> Studi di Trento, iniziativa "100 progetti per il Comune di Trento".
+> Stack: backend Java 21 / Spring Boot, ottimizzatore OR-Tools CP-SAT,
+> frontend React + TypeScript, PostgreSQL.
+
+## Sito vetrina (indicizzabile)
+
+- [Presentazione e video challenge](https://t-e-p-o.github.io/challenge-video/):
+  problema, funzionamento, dati, sicurezza, modello economico ipotizzato,
+  team e FAQ. Il video finale non è ancora pubblicato; la pagina riproduce
+  l'anteprima v0.4 (1:56), prerelease di lavoro.
+- [Dichiarazione di accessibilità del sito vetrina](https://t-e-p-o.github.io/challenge-video/accessibilita.html):
+  stato dichiarato senza claim di conformità, limiti noti e segnalazione.
+
+## Demo (dati sintetici, noindex)
+
+- [Demo pubblica](https://tepo.onrender.com/): dataset sintetico dichiarato
+  (100 edifici e 300 interventi fittizi), nessun dato reale del Comune.
+  È marcata `noindex` sul suo host proprio per non essere scambiata per il
+  prodotto reale; questo sito vetrina è invece la superficie da indicizzare.
+- [Dichiarazione di accessibilità della demo](https://tepo.onrender.com/accessibilita.html)
+
+## Codice e deliverable
+
+- [Repository TEPO](https://github.com/T-E-P-O/TEPO): codice sorgente e README.
+- [D1 — Deliverable](https://github.com/T-E-P-O/D1)
+- [D2 — Deliverable](https://github.com/T-E-P-O/D2)
+- [D3 — Report finale](https://github.com/T-E-P-O/D3)
+- [Repository video challenge](https://github.com/T-E-P-O/challenge-video):
+  anteprime v0.1–v0.4 come prerelease e sorgente di questo sito (`docs/`).
+- [Organizzazione GitHub T-E-P-O](https://github.com/T-E-P-O)
+
+## Fatti da non fraintendere
+
+- I dati della demo sono sintetici e dichiarati tali; costi, risparmi ed
+  emissioni mostrati sono valori fittizi del dataset demo. Un eventuale
+  pilot su dati reali richiede l'autorizzazione del Comune e non è stato
+  eseguito.
+- TEPO non progetta interventi, non stima costi o benefici e non decide in
+  autonomia: ottimizza tra candidati già individuati dai servizi tecnici,
+  dichiara se l'ottimalità è provata entro i tempi di calcolo impostati e
+  spiega le scelte; la decisione resta all'Amministrazione.
+- L'assistente AI è opzionale e human-in-the-loop: senza configurazione è
+  rule-based e locale; nessuna proposta viene applicata senza conferma
+  esplicita dell'utente.
+- I prezzi del modello economico sul sito sono un'ipotesi del team da
+  validare, non contratti né ricavi.
+- Nessuna conformità WCAG è dichiarata per vetrina o demo: l'audit completo
+  non è stato eseguito (vedi le dichiarazioni di accessibilità).

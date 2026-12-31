@@ -3,19 +3,82 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>TEPO: scegliere gli interventi energetici con un solo budget</title>
-<meta name="description" content="TEPO aiuta il Comune a confrontare gli interventi di efficientamento energetico entro un budget: propone un portafoglio, dichiara se l'ottimalità è provata e spiega ogni esclusione. L'AI propone. L'utente confronta. Il Comune decide.">
+<title>TEPO — Trento Energy Portfolio Optimizer | Video challenge e progetto</title>
+<meta name="description" content="TEPO (Trento Energy Portfolio Optimizer) è il Decision Support System del team T14 per scegliere portafogli di interventi di efficientamento energetico sugli edifici del Comune di Trento. L'AI propone. L'utente confronta. Il Comune decide. Demo su dati sintetici.">
+<!-- Vetrina pubblica indicizzabile (issue TEPO #69): a differenza della demo
+     su dati sintetici, marcata noindex sul suo host, questa pagina presenta
+     il progetto e va trovata. robots.txt e sitemap.xml sono in questa cartella. -->
+<meta name="robots" content="index, follow">
 <link rel="canonical" href="https://t-e-p-o.github.io/challenge-video/">
+<meta name="theme-color" content="#f7f2e7">
 <meta property="og:type" content="website">
-<meta property="og:title" content="TEPO: scegliere gli interventi energetici con un solo budget">
-<meta property="og:description" content="L'AI propone. L'utente confronta. Il Comune decide. Demo pubblica su dati sintetici dichiarati.">
+<meta property="og:site_name" content="TEPO">
+<meta property="og:locale" content="it_IT">
+<meta property="og:title" content="TEPO — Trento Energy Portfolio Optimizer | Video challenge e progetto">
+<meta property="og:description" content="Decision Support System per i portafogli di interventi di efficientamento energetico sugli edifici del Comune di Trento. L'AI propone. L'utente confronta. Il Comune decide. Demo pubblica su dati sintetici dichiarati.">
 <meta property="og:url" content="https://t-e-p-o.github.io/challenge-video/">
-<meta property="og:image" content="https://t-e-p-o.github.io/challenge-video/assets/poster.jpg">
+<meta property="og:image" content="https://t-e-p-o.github.io/challenge-video/assets/logo.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1254">
+<meta property="og:image:height" content="1254">
+<meta property="og:image:alt" content="Marchio TEPO">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="TEPO — Trento Energy Portfolio Optimizer | Video challenge e progetto">
+<meta name="twitter:description" content="Decision Support System per i portafogli di interventi di efficientamento energetico sugli edifici del Comune di Trento. L'AI propone. L'utente confronta. Il Comune decide. Demo pubblica su dati sintetici dichiarati.">
+<meta name="twitter:image" content="https://t-e-p-o.github.io/challenge-video/assets/logo.png">
+<meta name="twitter:image:alt" content="Marchio TEPO">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://t-e-p-o.github.io/challenge-video/#sito",
+      "url": "https://t-e-p-o.github.io/challenge-video/",
+      "name": "TEPO — Trento Energy Portfolio Optimizer",
+      "alternateName": "TEPO",
+      "inLanguage": "it",
+      "description": "Sito vetrina e video della challenge di TEPO, Decision Support System per la selezione di portafogli di interventi di efficientamento energetico sul patrimonio edilizio del Comune di Trento.",
+      "publisher": {
+        "@type": "Organization",
+        "name": "T-E-P-O (team T14)",
+        "url": "https://github.com/T-E-P-O"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://t-e-p-o.github.io/challenge-video/#tepo",
+      "name": "TEPO — Trento Energy Portfolio Optimizer",
+      "alternateName": "TEPO",
+      "slogan": "L'AI propone. L'utente confronta. Il Comune decide.",
+      "description": "Decision Support System per la selezione di portafogli di interventi di efficientamento energetico sul patrimonio edilizio del Comune di Trento, con ottimizzazione OR-Tools CP-SAT e motivazioni verificabili. La demo pubblica usa un dataset sintetico, senza dati reali del Comune.",
+      "url": "https://t-e-p-o.github.io/challenge-video/",
+      "image": "https://t-e-p-o.github.io/challenge-video/assets/logo.png",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web",
+      "inLanguage": "it",
+      "codeRepository": "https://github.com/T-E-P-O/TEPO",
+      "license": "https://github.com/T-E-P-O/TEPO/blob/main/LICENSE",
+      "author": [
+        { "@type": "Person", "name": "Mirco Negri", "url": "https://github.com/mirconegri" },
+        { "@type": "Person", "name": "Gabriele Duca", "url": "https://github.com/Ghebbb" },
+        { "@type": "Person", "name": "Riccardo Scheda", "url": "https://github.com/scheddiee" }
+      ],
+      "sameAs": [
+        "https://github.com/T-E-P-O/TEPO",
+        "https://github.com/T-E-P-O/challenge-video",
+        "https://tepo.onrender.com/"
+      ]
+    }
+  ]
+}
+</script>
 <link rel="icon" type="image/png" href="assets/logo.png">
 <script>document.documentElement.classList.add("js");</script>
 <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body id="top">
+<a class="skip-link" href="#contenuto">Salta al contenuto</a>
 <header class="nav">
   <a class="brand" href="#top" aria-label="TEPO, torna su">
     <img src="assets/logo.png" alt="" width="34" height="34">
@@ -32,12 +95,12 @@
   <a class="btn btn-small" href="https://tepo.onrender.com" target="_blank" rel="noopener">Prova la demo</a>
 </header>
 
-<main id="top">
+<main id="contenuto" tabindex="-1">
   <section class="hero">
     <div class="hero-text reveal">
       <p class="context">100 progetti per il Comune di Trento · Ingegneria del Software, UniTrento</p>
       <h1>Tante strade possibili. <span class="accent">Un solo budget.</span></h1>
-      <p class="lead">TEPO aiuta il tecnico comunale a spendere meglio il budget di efficientamento energetico: dato un catalogo di interventi e un budget limitato, propone un portafoglio e spiega ogni scelta. Il risultato dichiara se l’ottimalità è provata.</p>
+      <p class="lead">TEPO (Trento Energy Portfolio Optimizer) è un Decision Support System per il Comune di Trento: aiuta il tecnico comunale a spendere meglio il budget di efficientamento energetico. Dato un catalogo di interventi e un budget limitato, propone un portafoglio e spiega ogni scelta; il risultato dichiara se l’ottimalità è provata.</p>
       <p class="slogan">L’AI propone. L’utente confronta. Il Comune decide.</p>
       <div class="hero-cta">
         <a class="btn" href="#video">Guarda il video</a>
@@ -47,7 +110,7 @@
     </div>
     <div class="hero-media reveal">
       <a class="poster-card" href="#video" aria-label="Vai al video di presentazione">
-        <img src="assets/poster.jpg" alt="Immagine di anteprima del video di presentazione di TEPO" width="1920" height="1080">
+        <img src="assets/poster.jpg" alt="Immagine di anteprima del video di presentazione di TEPO" width="1920" height="1080" fetchpriority="high" decoding="async">
         <span class="play" aria-hidden="true"></span>
       </a>
       <div class="budget-bar" aria-hidden="true">
@@ -62,14 +125,14 @@
     <div class="stat"><span class="stat-num">100</span><span class="stat-label">edifici nella demo</span></div>
     <div class="stat"><span class="stat-num">300</span><span class="stat-label">interventi candidati</span></div>
     <div class="stat"><span class="stat-num">7</span><span class="stat-label">motivi espliciti di esclusione</span></div>
-    <div class="stat"><span class="stat-num">20</span><span class="stat-label">endpoint REST documentati</span></div>
+    <div class="stat"><span class="stat-num">22</span><span class="stat-label">operazioni API documentate</span></div>
   </section>
 
   <section id="video" class="section">
     <h2 class="reveal">Il video della challenge</h2>
     <p class="section-lead reveal">Il video finale non è ancora pubblicato. Qui sotto c’è l’anteprima più recente, la v0.4 (1:56), pubblicata come prerelease: è una versione di lavoro, superata dal video finale in preparazione. Le anteprime precedenti sono nella repository, anch’esse come prerelease.</p>
     <div class="player reveal" id="player">
-      <img class="player-poster" src="assets/poster.jpg" alt="Immagine di anteprima del video di presentazione di TEPO" width="1920" height="1080">
+      <img class="player-poster" src="assets/poster.jpg" alt="Immagine di anteprima del video di presentazione di TEPO" width="1920" height="1080" loading="lazy" decoding="async">
       <button class="player-btn" id="playBtn" type="button" aria-label="Riproduci l'anteprima v0.4 del video">
         <span class="play" aria-hidden="true"></span>
         <span>Guarda l’anteprima v0.4 (1:56)</span>
@@ -125,7 +188,7 @@
         <span class="step-num" aria-hidden="true">3</span>
         <div>
           <h3>Il Comune decide, con le ragioni</h3>
-          <p>Un solver esatto CP-SAT calcola il portafoglio proposto e dichiara se l’ottimalità è provata. Ogni esclusione ha uno dei 7 motivi espliciti. La decisione finale resta al Comune.</p>
+          <p>Un solver CP-SAT calcola il portafoglio proposto e dichiara se l’ottimalità è provata entro i tempi di calcolo impostati. Ogni esclusione ha uno dei 7 motivi espliciti. La decisione finale resta al Comune.</p>
         </div>
       </li>
     </ol>
@@ -174,8 +237,8 @@
     <h2 class="reveal">Perché fidarsi, e dove sono i limiti</h2>
     <dl class="defs reveal">
       <div>
-        <dt>Solver esatto e deterministico</dt>
-        <dd>OR-Tools CP-SAT con spareggio deterministico in 4 passi e interi in centesimi per il denaro: a parità di dati e budget, chiunque riesegue ottiene lo stesso portafoglio. Se il tempo di calcolo si esaurisce prima della prova, il risultato lo dichiara invece di presentarsi come ottimo.</dd>
+        <dt>Solver CP-SAT deterministico</dt>
+        <dd>OR-Tools CP-SAT con spareggio deterministico e interi in centesimi per il denaro: a parità di dati e budget, chiunque riesegue ottiene lo stesso portafoglio. Se il tempo di calcolo si esaurisce prima della prova, il risultato lo dichiara invece di presentarsi come ottimo.</dd>
       </div>
       <div>
         <dt>Ragioni esplicite, mai inventate</dt>
@@ -282,6 +345,9 @@
   <section id="faq" class="section">
     <h2 class="reveal">Domande frequenti</h2>
     <div class="faq reveal">
+      <details><summary>Cos’è TEPO e per chi è?</summary><p>TEPO (Trento Energy Portfolio Optimizer) è un Decision Support System per i tecnici del Comune di Trento: seleziona portafogli di interventi di efficientamento energetico sugli edifici comunali entro un budget, con ottimizzazione OR-Tools CP-SAT e motivazioni verificabili per ogni esclusione. È un progetto accademico del team T14 (Mirco Negri, Gabriele Duca, Riccardo Scheda) per il corso di Ingegneria del Software dell’Università degli Studi di Trento, iniziativa “100 progetti per il Comune di Trento”. L’AI propone. L’utente confronta. Il Comune decide.</p></details>
+      <details><summary>Che dati usa la demo pubblica?</summary><p>Dati sintetici dichiarati: 100 edifici e 300 interventi fittizi, nessun dato reale del Comune. Per questo la demo è marcata <code>noindex</code> sul suo host, mentre questo sito vetrina è indicizzabile: presenta il progetto senza presentare i dati sintetici come reali. Un eventuale pilot su dati reali richiede l’autorizzazione del Comune e non è stato eseguito.</p></details>
+      <details><summary>Dove sono codice e deliverable?</summary><p>Nelle repository pubbliche dell’organizzazione T-E-P-O: <a href="https://github.com/T-E-P-O/TEPO" target="_blank" rel="noopener">codice sorgente TEPO</a>, <a href="https://github.com/T-E-P-O/D1" target="_blank" rel="noopener">D1</a>, <a href="https://github.com/T-E-P-O/D2" target="_blank" rel="noopener">D2</a> e <a href="https://github.com/T-E-P-O/D3" target="_blank" rel="noopener">D3</a>, collegati anche nella sezione <a href="#documentazione">Codice e documentazione pubblici</a> di questa pagina.</p></details>
       <details><summary>Perché non usare un foglio Excel?</summary><p>Con 300 interventi binari le combinazioni sono 2<sup>300</sup>: nessuna selezione manuale le esplora tutte né spiega le esclusioni in modo coerente. Excel resta ottimo per il catalogo; TEPO aggiunge il calcolo del portafoglio, riproducibile e motivato, dichiarando se l’ottimalità è provata.</p></details>
       <details><summary>L’AI decide al posto dei tecnici?</summary><p>No. L’assistente propone i parametri dello scenario e la proposta resta inattiva finché l’operatore non la accetta. Il calcolo è deterministico, le ragioni sono esplicite e la decisione finale è del Comune.</p></details>
       <details><summary>I risparmi stimati sono realistici?</summary><p>Nella demo derivano da un modello dichiarato e sono marcati sintetici (€1,78 Mln/anno di risparmio potenziale nel modello). Con un catalogo reale dipendono dalla qualità delle stime degli interventi: TEPO ottimizza rispetto alle stime fornite. Un pilot su dati reali richiede l’autorizzazione del Comune.</p></details>
@@ -312,11 +378,12 @@
     <a href="https://github.com/T-E-P-O/D2" target="_blank" rel="noopener">D2</a>
     <a href="https://github.com/T-E-P-O/D3" target="_blank" rel="noopener">D3</a>
     <a href="https://github.com/T-E-P-O/challenge-video" target="_blank" rel="noopener">Repository video</a>
-    <a href="https://github.com/T-E-P-O/.github" target="_blank" rel="noopener">Profilo organizzazione</a>
+    <a href="https://github.com/T-E-P-O" target="_blank" rel="noopener">Profilo organizzazione</a>
+    <a href="accessibilita.html">Accessibilità</a>
   </nav>
   <p class="foot-note">La demo pubblica usa un dataset sintetico dichiarato. Il video finale non è ancora pubblicato; le anteprime v0.3 e v0.4 sono prerelease nella repository del video.</p>
 </footer>
 
-<script src="app.js"></script>
+<script src="app.js" defer></script>
 </body>
 </html>

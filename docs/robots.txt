@@ -1,0 +1,9 @@
+# TEPO — sito vetrina challenge (pubblico e indicizzabile).
+# A differenza della demo su dati sintetici, marcata noindex sul suo host
+# (tepo.onrender.com, decisione TEPO #69 opzione A), questa vetrina presenta
+# il progetto e va trovata. Nessun blocco per i crawler leciti, inclusi
+# quelli AI. Mappa dei contenuti per gli assistenti: llms.txt
+User-agent: *
+Allow: /
+
+Sitemap: https://t-e-p-o.github.io/challenge-video/sitemap.xml

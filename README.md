@@ -22,6 +22,8 @@ TEPO aiuta il tecnico comunale a scegliere come spendere il budget di efficienta
 
 La pagina di presentazione del progetto è online su GitHub Pages: https://t-e-p-o.github.io/challenge-video/ (sorgente in [`docs/`](docs/), branch `main`). Spiega TEPO per filo e per segno (problema, funzionamento, dati, sicurezza, business plan, team, FAQ) con la stessa identità visiva del video e permette di guardare l'anteprima del video.
 
+Il sito vetrina è la superficie pubblica indicizzabile del progetto: title, meta description, canonical, Open Graph, Twitter card e dati strutturati JSON-LD con soli fatti veri, `robots.txt`, `sitemap.xml` (presentazione e dichiarazione di accessibilità), pagina `404.html`, `llms.txt` con la mappa dei contenuti reali e [dichiarazione di accessibilità](https://t-e-p-o.github.io/challenge-video/accessibilita.html) senza claim di conformità non verificati. La demo su dati sintetici resta invece marcata `noindex` sul suo host, per non essere scambiata per il prodotto reale.
+
 ## Collegamenti
 
 - Demo pubblica: https://tepo.onrender.com

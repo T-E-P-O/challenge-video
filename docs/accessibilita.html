@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dichiarazione di accessibilità del sito vetrina — TEPO</title>
+<meta name="description" content="Dichiarazione di accessibilità del sito vetrina di TEPO (Trento Energy Portfolio Optimizer): stato dichiarato senza claim di conformità, cosa è curato e verificato, limiti noti e come segnalare una barriera.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://t-e-p-o.github.io/challenge-video/accessibilita.html">
+<meta name="theme-color" content="#f7f2e7">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="TEPO">
+<meta property="og:locale" content="it_IT">
+<meta property="og:title" content="Dichiarazione di accessibilità del sito vetrina — TEPO">
+<meta property="og:description" content="Stato dichiarato senza claim di conformità, cosa è curato e verificato, limiti noti e canale di segnalazione delle barriere.">
+<meta property="og:url" content="https://t-e-p-o.github.io/challenge-video/accessibilita.html">
+<meta property="og:image" content="https://t-e-p-o.github.io/challenge-video/assets/logo.png">
+<meta property="og:image:alt" content="Marchio TEPO">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Dichiarazione di accessibilità del sito vetrina — TEPO">
+<meta name="twitter:description" content="Stato dichiarato senza claim di conformità, cosa è curato e verificato, limiti noti e canale di segnalazione delle barriere.">
+<meta name="twitter:image" content="https://t-e-p-o.github.io/challenge-video/assets/logo.png">
+<meta name="twitter:image:alt" content="Marchio TEPO">
+<link rel="icon" type="image/png" href="assets/logo.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip-link" href="#contenuto">Salta al contenuto</a>
+<header class="nav">
+  <a class="brand" href="./" aria-label="TEPO, torna alla presentazione">
+    <img src="assets/logo.png" alt="" width="34" height="34">
+    <span>TEPO</span>
+  </a>
+  <nav aria-label="Collegamenti principali">
+    <a href="./">Presentazione</a>
+    <a href="./#documentazione">Documentazione</a>
+    <a href="./#faq">FAQ</a>
+  </nav>
+  <a class="btn btn-small" href="https://tepo.onrender.com" target="_blank" rel="noopener">Prova la demo</a>
+</header>
+
+<main id="contenuto" class="prose" tabindex="-1">
+  <p class="context">TEPO — Trento Energy Portfolio Optimizer · Sito vetrina della challenge</p>
+  <h1>Dichiarazione di accessibilità</h1>
+  <p>Questa dichiarazione riguarda il sito vetrina di TEPO, il Decision Support System del team T14 per la selezione di portafogli di interventi di efficientamento energetico sugli edifici del Comune di Trento. Segue lo spirito della Legge Stanca e delle dichiarazioni in stile AgID, con riferimento a EN 301 549 / WCAG 2.2 livello AA, ma è una dichiarazione volontaria di un progetto accademico: TEPO non è un servizio pubblico attivo e la demo collegata usa dati sintetici. La dichiarazione della demo è separata e sta sul suo host.</p>
+
+  <h2>Stato di conformità</h2>
+  <p><strong>Nessuna conformità è dichiarata.</strong> Non è stato eseguito un audit completo di accessibilità, automatico o manuale, su questa pagina e sulla presentazione, quindi non affermiamo la conformità a WCAG 2.2 AA, EN 301 549 o ad altri standard. L'impegno del progetto è verso WCAG 2.2 AA; lo stato reale è quello descritto sotto, verificato nel codice alla data di aggiornamento.</p>
+
+  <h2>Cosa è curato e verificato nel codice</h2>
+  <ul>
+    <li>Contenuti principali in HTML statico: presentazione, FAQ e questa dichiarazione restano leggibili e navigabili senza JavaScript; i collegamenti sono ancoraggi reali con <code>href</code>.</li>
+    <li>Collegamento «Salta al contenuto» come primo elemento focalizzabile e focus da tastiera sempre visibile (<code>:focus-visible</code> con contorno dedicato).</li>
+    <li>Rispetto di <code>prefers-reduced-motion</code>: scorrimento morbido, animazioni e reveal disattivati o ridotti allo stato finale.</li>
+    <li>Testo alternativo reale per le immagini informative (poster del video); marchio decorativo con <code>alt=""</code> dentro un collegamento etichettato; dimensioni delle immagini dichiarate nel markup.</li>
+    <li>FAQ con elementi nativi <code>details</code>/<code>summary</code>, tabella dei prezzi ipotizzati con didascalia e intestazioni di riga e colonna, etichette <code>aria-label</code> su navigazione e controlli principali.</li>
+    <li>Contrasti della palette misurati sulle coppie testo/sfondo usate: testo principale su fondo circa 15:1, testo secondario circa 9,2:1, accento e collegamenti circa 6:1, bianco su accento circa 6,7:1. Sono misure puntuali sulle coppie dichiarate, non una verifica di ogni stato e componente.</li>
+    <li>Stesso contenuto su mobile e desktop: nessuna sezione nascosta a una delle due viste.</li>
+  </ul>
+
+  <h2>Limiti noti</h2>
+  <ul>
+    <li>Il video di anteprima v0.4 riprodotto in pagina non ha ancora sottotitoli né trascrizione: sono previsti per il video finale. In alternativa, i contenuti del progetto sono descritti per intero nel testo statico della presentazione.</li>
+    <li>La miniatura interattiva «Prova il meccanismo, in miniatura» richiede JavaScript e aggiorna i risultati in pagina; senza JavaScript resta la spiegazione testuale del meccanismo e il collegamento alla demo.</li>
+    <li>Non è stata fatta una verifica completa con tecnologie assistive (lettori di schermo, ingrandimento, navigazione solo da tastiera su tutti i flussi): barriere non ancora emerse possono esistere.</li>
+    <li>Dimensioni dei bersagli tattili e contrasti di ogni stato interattivo sono stati curati in progettazione, non misurati in modo sistematico.</li>
+  </ul>
+
+  <h2>Segnalazione di barriere</h2>
+  <p>Chi incontra una barriera su questo sito può segnalarla aprendo una issue nella repository del sito e del video: <a href="https://github.com/T-E-P-O/challenge-video/issues" target="_blank" rel="noopener">github.com/T-E-P-O/challenge-video/issues</a>. Per barriere nella demo, la repository è <a href="https://github.com/T-E-P-O/TEPO/issues" target="_blank" rel="noopener">github.com/T-E-P-O/TEPO/issues</a>. Indicare pagina, azione tentata, tecnologia assistiva usata e cosa impedisce di completarla aiuta a riprodurre e correggere il problema. Le barriere corrette o dichiarate come limiti noti aggiornano questa pagina.</p>
+
+  <h2>Aggiornamento</h2>
+  <p>Ultimo aggiornamento: 31 dicembre 2026.</p>
+  <p><a href="./">Torna alla presentazione di TEPO</a> · <a href="https://tepo.onrender.com/accessibilita.html" target="_blank" rel="noopener">Dichiarazione di accessibilità della demo</a> · <a href="https://github.com/T-E-P-O/TEPO" target="_blank" rel="noopener">Codice e README</a></p>
+</main>
+
+<footer>
+  <p>TEPO, Trento Energy Portfolio Optimizer · Gruppo T14: Mirco Negri, Gabriele Duca, Riccardo Scheda</p>
+  <nav class="foot-links" aria-label="Collegamenti pubblici del progetto">
+    <a href="./">Presentazione</a>
+    <a href="https://tepo.onrender.com" target="_blank" rel="noopener">Demo</a>
+    <a href="https://github.com/T-E-P-O/TEPO" target="_blank" rel="noopener">Codice TEPO</a>
+    <a href="https://github.com/T-E-P-O/D1" target="_blank" rel="noopener">D1</a>
+    <a href="https://github.com/T-E-P-O/D2" target="_blank" rel="noopener">D2</a>
+    <a href="https://github.com/T-E-P-O/D3" target="_blank" rel="noopener">D3</a>
+    <a href="accessibilita.html" aria-current="page">Accessibilità</a>
+  </nav>
+  <p class="foot-note">La demo pubblica usa un dataset sintetico dichiarato e nessuna conformità WCAG è dichiarata per questo sito.</p>
+</footer>
+</body>
+</html>

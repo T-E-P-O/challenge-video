@@ -204,3 +204,21 @@ footer p{margin:4px 0}
   .nav .btn-small{margin-left:auto}
   .toy-list li{flex-wrap:wrap}
 }
+
+/* Salta al contenuto: visibile solo con focus da tastiera. */
+.skip-link{
+  position:absolute;left:16px;top:-64px;z-index:100;
+  background:var(--ink);color:#fff;font-weight:600;text-decoration:none;
+  padding:10px 16px;border-radius:0 0 10px 10px;
+}
+.skip-link:focus{top:0}
+
+/* Pagine di testo (accessibilita, 404): stessa palette e tipografia. */
+.prose{max-width:760px;padding-top:clamp(40px,6vw,64px)}
+.prose h1{font-size:clamp(2rem,5vw,3rem);margin-bottom:16px}
+.prose h2{font-size:clamp(1.35rem,3vw,1.8rem);margin:36px 0 12px}
+.prose p,.prose li{color:var(--ink-soft)}
+.prose p{margin:0 0 14px}
+.prose ul{margin:0 0 14px;padding-left:22px}
+.prose li{margin-bottom:8px}
+.prose strong{color:var(--ink)}

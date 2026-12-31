@@ -1,16 +1,12 @@
-// TEPO challenge site — configurazione video.
-// Player: asset Full HD della release v0.4 (la 4K è scaricabile dalla release). Al video finale: asset della release v1.0.
-const VIDEO = {
-  driveFileId: "1qyQCSvqAuew4Vu-T9P6F83fOP-sFE9SG",
-  driveFolder: "https://drive.google.com/drive/folders/1LLCPxLvsFUsouXpOc7EeiEuAmsWjdC9W?usp=sharing",
-  releaseUrl: "https://github.com/T-E-P-O/challenge-video/releases/download/v0.4/TEPO-video-challenge_v0.4.mp4",
-  useRelease: true
-};
+// TEPO challenge site.
+// Player: anteprima v0.4 (prerelease). Il video finale non è ancora pubblicato:
+// alla pubblicazione aggiornare VIDEO_URL con l'asset della release finale.
+const VIDEO_URL = "https://github.com/T-E-P-O/challenge-video/releases/download/v0.4/TEPO-video-challenge_v0.4.mp4";
 
 const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-/* Reveal on scroll */
-const revealEls = document.querySelectorAll(".reveal, .plan-bars");
+/* Reveal on scroll: senza JS o con reduced-motion i contenuti sono già visibili. */
+const revealEls = document.querySelectorAll(".reveal");
 if ("IntersectionObserver" in window && !reducedMotion) {
   const io = new IntersectionObserver((entries) => {
     for (const e of entries) {
@@ -25,66 +21,26 @@ if ("IntersectionObserver" in window && !reducedMotion) {
   revealEls.forEach((el) => el.classList.add("inview"));
 }
 
-/* Scroll progress fallback (quando animation-timeline non è supportata) */
-if (!CSS.supports("animation-timeline: scroll()")) {
-  const bar = document.querySelector(".scroll-progress");
-  const onScroll = () => {
-    const max = document.documentElement.scrollHeight - innerHeight;
-    bar.style.width = (max > 0 ? (scrollY / max) * 100 : 0) + "%";
-  };
-  addEventListener("scroll", onScroll, { passive: true });
-  onScroll();
-}
-
-/* Contatori animati */
-const counters = document.querySelectorAll("[data-count]");
-const animateCount = (el) => {
-  const target = Number(el.dataset.count);
-  if (reducedMotion) { el.textContent = target; return; }
-  const start = performance.now(), dur = 1200;
-  const tick = (now) => {
-    const p = Math.min((now - start) / dur, 1);
-    el.textContent = Math.round(target * (1 - Math.pow(1 - p, 3)));
-    if (p < 1) requestAnimationFrame(tick);
-  };
-  requestAnimationFrame(tick);
-};
-if ("IntersectionObserver" in window) {
-  const cio = new IntersectionObserver((entries) => {
-    for (const e of entries) if (e.isIntersecting) { animateCount(e.target); cio.unobserve(e.target); }
-  }, { threshold: 0.4 });
-  counters.forEach((el) => cio.observe(el));
-} else {
-  counters.forEach(animateCount);
-}
-
-/* Player: carica il video solo al click */
+/* Player: carica il video solo al click, con stato di errore visibile. */
 const player = document.getElementById("player");
 const playBtn = document.getElementById("playBtn");
+const playerError = document.getElementById("playerError");
 playBtn.addEventListener("click", () => {
-  if (VIDEO.useRelease) {
-    const v = document.createElement("video");
-    v.src = VIDEO.releaseUrl;
-    v.controls = true;
-    v.autoplay = true;
-    v.setAttribute("playsinline", "");
-    v.style.cssText = "position:absolute;inset:0;width:100%;height:100%";
-    player.replaceChildren(v);
-    return;
-  }
-  if (VIDEO.driveFileId && !VIDEO.driveFileId.startsWith("__")) {
-    const f = document.createElement("iframe");
-    f.src = "https://drive.google.com/file/d/" + VIDEO.driveFileId + "/preview";
-    f.allow = "autoplay; fullscreen";
-    f.allowFullscreen = true;
-    f.title = "Anteprima del video TEPO";
-    player.replaceChildren(f);
-    return;
-  }
-  window.open(VIDEO.driveFolder, "_blank", "noopener");
+  const v = document.createElement("video");
+  v.src = VIDEO_URL;
+  v.controls = true;
+  v.autoplay = true;
+  v.setAttribute("playsinline", "");
+  v.setAttribute("aria-label", "Anteprima v0.4 del video di presentazione di TEPO");
+  v.addEventListener("error", () => { playerError.hidden = false; }, { once: true });
+  player.replaceChildren(v);
+  v.focus();
 });
 
-/* Mini-demo: budget → portafoglio (dati giocattolo, greedy deterministico per CO2/€) */
+/* Mini-demo: budget → portafoglio di esempio.
+   Dati inventati, scelta greedy per rapporto CO2/€: esempio semplificato,
+   non il solver CP-SAT di TEPO e nessun risultato dichiarato ottimo.
+   Aggiornamento immediato a ogni input, senza animazioni che ritardano. */
 const INTERVENTIONS = [
   { name: "Fotovoltaico scuole", cost: 0.62, save: 0.118, co2: 210, buildings: 5 },
   { name: "Cappotto termico", cost: 0.54, save: 0.096, co2: 168, buildings: 4 },
@@ -133,7 +89,7 @@ function renderToy() {
     name.textContent = it.name + " · " + fmtM(it.cost);
     const tag = document.createElement("span");
     tag.className = "tag" + (inside ? "" : " tag-out");
-    tag.textContent = inside ? "entra: miglior rapporto CO₂/€" : "non entra: budget";
+    tag.textContent = inside ? "nel portafoglio di esempio" : "fuori: budget";
     li.append(name, tag);
     return li;
   }));

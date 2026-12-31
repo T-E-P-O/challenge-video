@@ -4,13 +4,13 @@ Questa repository è pubblica dal 20/12/2026: sito e bozze di lavoro sono visibi
 
 ## Controlli prima della pubblicazione
 
-- [ ] Video finale scelto dal team (base: anteprima v0.1 migliorata) e durata verificata entro 3:00
+- [ ] Video finale scelto dal team secondo il copione approvato e durata verificata entro 3:00; anteprime v0.1–v0.4 superate, non riusare scene con working name o numeri inventati
 - [ ] Voce fuori campo definitiva registrata dal team (niente voce sintetica di prova)
 - [ ] Musica con diritti a posto per la diffusione pubblica (licenza o royalty-free documentata)
 - [ ] Sottotitoli italiani `.srt` allineati al montaggio finale
-- [ ] Controllo frame: nessun dato reale oltre la riga aggregata sulle 8 scuole, nessun dato personale, nessun logo del Comune senza autorizzazione
+- [ ] Controllo frame: nessun dato reale né aggregato reale, nessun working name, nessun dato personale, nessun logo del Comune senza autorizzazione
 - [ ] Poster sostituito con un frame del video finale (`assets/poster-anteprima.jpg` → `assets/poster.jpg`, aggiorna il README e `docs/assets/poster.jpg`)
-- [ ] Sito in `docs/` allineato al video finale: in `docs/app.js` imposta `VIDEO.useRelease = true` (il player userà l'asset della release `v1.0` invece dell'anteprima Drive) e aggiorna i testi che parlano di anteprime
+- [ ] Sito in `docs/` allineato al video finale: aggiorna in `docs/app.js` l'URL del player alla release `v1.0` e i testi che parlano di anteprime
 - [ ] Indicazioni DoL di gennaio verificate: se consentono un link di streaming, aggiungilo nel README accanto alla release
 
 ## Release (stile deliverable D1/D2/D3)

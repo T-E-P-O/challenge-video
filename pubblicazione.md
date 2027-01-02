@@ -5,7 +5,7 @@ Questa repository è pubblica dal 20/12/2026: sito e bozze di lavoro sono visibi
 ## Controlli prima della pubblicazione
 
 - [ ] Video finale scelto dal team secondo il copione approvato e durata verificata entro 3:00; anteprime v0.1–v0.4 superate, non riusare scene con working name o numeri inventati
-- [ ] Voce fuori campo definitiva registrata dal team (niente voce sintetica di prova)
+- [ ] Voce fuori campo definitiva approvata dal team
 - [ ] Musica con diritti a posto per la diffusione pubblica (licenza o royalty-free documentata)
 - [ ] Sottotitoli italiani `.srt` allineati al montaggio finale
 - [ ] Controllo frame: nessun dato reale né aggregato reale, nessun working name, nessun dato personale, nessun logo del Comune senza autorizzazione
@@ -20,7 +20,7 @@ Questa repository è pubblica dal 20/12/2026: sito e bozze di lavoro sono visibi
 3. Descrizione della release: una riga con durata, formato e dichiarazione dei dati sintetici.
 4. Verifica la pagina release da browser pulito (download e riproduzione dell'MP4).
 5. Verifica il sito https://t-e-p-o.github.io/challenge-video/ da browser pulito, player incluso (GitHub Pages già attivo su `main` `/docs` dal 20/12/2026).
-6. Se il team lo approva, linka la release in D3 §6 nella v1.2.
+6. Se il team lo approva, linka la release in D3 §6 nella prossima versione del D3.
 
 ## Dopo la pubblicazione
 
